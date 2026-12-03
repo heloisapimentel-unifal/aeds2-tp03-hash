@@ -1,0 +1,11 @@
+# Arquivos gerados na compilação
+*.o
+tp03
+tp03.exe
+testes/teste
+testes/teste.exe
+experimentos/bench
+experimentos/bench.exe
+
+# Relatório (fica fora do repositório)
+relatorio/
